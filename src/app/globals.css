@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@font-face {
+  font-family: 'Noto Sans Thai';
+  src: url('/niramit_system/fonts/noto/NotoSansThai-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@theme {
+  --font-noto: 'Noto Sans Thai', sans-serif;
+
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  
+  --color-main-color: #115591;
+  --color-second-color: #45A9DB4D;
+  --color-thrid-color: #0272D6;
+  --color-gray-1: #F9F9F9;
+
+  --color-gradient-dark: rgba(17, 85, 145, 1);
+  --color-gradient-medium: rgba(17, 85, 145, 0.6);
+  --color-gradient-light: rgba(17, 85, 145, 0.3);
+  --color-gradient-transparent: rgba(17, 85, 145, 0.1);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+h1 {
+  @apply text-4xl font-bold;
+}
+
+h2 {
+  @apply text-3xl font-bold;
+}
+
+h3 {
+  @apply text-2xl font-bold;
+}
+
+h4 {
+  @apply text-xl font-bold;
+}
+
+h5 {
+  @apply text-lg font-bold;
+}
+
+h6 {
+  @apply text-base font-bold;
+}
+
+.container {
+  @apply p-5 border border-gray-300 rounded-xl;
+}
+
+/* .input-search {
+  @apply input bg-white border border-gray-300 rounded-full px-4 py-2;
+}
+
+.btn-main-1 {
+  @apply bg-gradient-to-r from-[#115591] to-[#0272D6] cursor-pointer btn text-white hover:opacity-80 rounded-full;
+}
+
+.btn-main-outline1 {
+  @apply btn btn-outline text-transparent bg-clip-text border-2 rounded-full border-[#115591] hover:bg-[#115591] hover:opacity-80;
+  background-image: linear-gradient(to right, #115591, #0272D6);
+  -webkit-text-fill-color: transparent;
+}
+
+.container {
+  @apply p-5 border border-gray-300 rounded-xl;
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Noto Sans Thai', sans-serif;
+}
